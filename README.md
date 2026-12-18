@@ -1,20 +1,9 @@
-# Jo Poly
+**Jo Poly | جو بولي**
+ابنِ إمبراطوريتك التجارية في مدينة أردنية ثلاثية الأبعاد! ارمِ النرد، وتنقّل بشخصيتك على لوح من 36 خانة بين المحلات والمطاعم والمصانع، واشترِ العقارات واجمع الإيجارات وتجنّب السجن، حتى تصبح الأغنى بين أصدقائك.
 
-لعبة Jo Poly نسخة تعمل من GitHub Pages، واللعب أونلاين فيها عن طريق Supabase (مجاني).
+- **العب أونلاين:** أنشئ غرفة، وشارك رابطها مع أصدقائك، وكل واحد يلعب من جهازه.
+- **6 شخصيات:** اختر شخصيتك ولونك وابدأ.
+- **مدينة حيّة:** إضاءة ليل ونهار وكاميرا تتبع كل حركة.
+- **بالعربي والإنجليزي،** وتعمل على الهاتف والكمبيوتر بلا تحميل.
 
-## 1) مشروع Supabase
-1. أنشئ حساباً مجانياً على supabase.com ثم مشروعاً جديداً.
-2. من Project Settings ثم API (أو Data API) انسخ:
-   - Project URL
-   - المفتاح العام anon public (أو publishable key). لا تستعمل مفتاح service_role أبداً.
-3. افتح الملف config.js وضع القيمتين بين علامات التنصيص.
-4. في Realtime Settings تأكد أن خيار "Private channels only" مطفأ.
-
-## 2) GitHub Pages
-1. أنشئ مستودعاً عاماً جديداً على GitHub (مثلاً jopoly).
-2. Add file ثم Upload files، واسحب كل محتوى هذا المجلد (index.html و config.js و .nojekyll والمجلدات assets و characters و models) ثم Commit.
-3. Settings ثم Pages: اختر Deploy from a branch، الفرع main والمجلد / (root)، ثم Save.
-4. بعد دقيقة أو اثنتين يظهر الرابط: https://اسمك.github.io/jopoly/
-
-## اللعب
-افتح الرابط، اختر "أونلاين"، أنشئ غرفة، واضغط زر مشاركة الرابط وأرسله لأصدقائك.
+Build your business empire in a 3D Jordanian city! Roll the dice, move across a 36-tile board of shops, restaurants and factories, buy property, collect rent and stay out of jail. Create an online room, share the link, and play with friends from any device, in Arabic or English, right in your browser.
